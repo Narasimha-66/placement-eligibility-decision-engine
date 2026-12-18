@@ -28,9 +28,9 @@ public class Candidate {
         return graduationYear;
     }
 
-    public boolean hasSkill(String skill) {
+    public boolean hasSkill(String requiredSkill) {
         for(int i=0;i<skills.length;i++) {
-            if(skills[i].equalsIgnoreCase(skill))
+            if(skills[i].equalsIgnoreCase(requiredSkill))
                 return true;
         }
         return false;

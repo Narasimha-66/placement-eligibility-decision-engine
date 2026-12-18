@@ -7,8 +7,6 @@ public class EligibilityChecker {
             new GraduationYearRule(),
             new SkillRule()
         };
-
-
     }
 
     public boolean evaluate(Candidate candidate,Job job){
